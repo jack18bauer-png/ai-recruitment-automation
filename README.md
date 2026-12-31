@@ -1,5 +1,5 @@
 #Ai-recruitment-automation
-How I have a built a automation toolset at my work as a rec coordinator at Amazon. Similar to building a middlewear platform as well
+How I have a built a automation toolset at my work as a rec coordinator at Amazon. Similar to building a middleware platform as well
 **Built by Mahyar Shami** · Recruitment Coordinator · London, UK  
 [LinkedIn](https://linkedin.com/in/mahyar-shami-66b06367)
 
